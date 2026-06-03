@@ -83,13 +83,13 @@ Bitfer can build:
 
 ## Method 1 (recommended)
 
-curl -L https://raw.githubusercontent.com/YOURNAME/bitfer/main/install.sh | bash
+curl -L https://raw.githubusercontent.com/Risotto0337/bitfer/main/install.sh | bash
 
 ---
 
 ## Method 2 (manual)
 
-git clone https://github.com/YOURNAME/bitfer.git
+git clone https://github.com/Risotto0337/bitfer.git
 cd bitfer
 go build -o bitfer cmd/bitfer/main.go
 sudo mv bitfer /usr/local/bin/
