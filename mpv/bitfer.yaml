@@ -1,0 +1,11 @@
+name: mpv
+
+source:
+  url: https://github.com/mpv-player/mpv/archive/refs/tags/v0.41.0.tar.gz
+
+build:
+  steps:
+    - ./bootstrap.py
+    - ./waf configure
+    - ./waf build
+    - ./waf install DESTDIR=$DESTDIR

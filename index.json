@@ -1,0 +1,14 @@
+{
+  "mpv": {
+    "name": "mpv",
+    "path": "mpv/bitfer.yaml"
+  },
+  "ffmpeg": {
+    "name": "ffmpeg",
+    "path": "ffmpeg/bitfer.yaml"
+  },
+  "firefox": {
+    "name": "firefox",
+    "path": "firefox/bitfer.yaml"
+  }
+}
