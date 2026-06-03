@@ -1,0 +1,10 @@
+name: qemu
+
+source:
+  url: https://download.qemu.org/qemu-9.0.0.tar.xz
+
+build:
+  steps:
+    - ./configure --prefix=/usr
+    - make -j$(nproc)
+    - make install DESTDIR=$DESTDIR

@@ -1,14 +1,26 @@
 {
-  "mpv": {
-    "name": "mpv",
-    "path": "mpv/bitfer.yaml"
+  "wine": {
+    "name": "wine",
+    "path": "wine/bitfer.yaml"
   },
-  "ffmpeg": {
-    "name": "ffmpeg",
-    "path": "ffmpeg/bitfer.yaml"
+  "qemu": {
+    "name": "qemu",
+    "path": "qemu/bitfer.yaml"
   },
-  "firefox": {
-    "name": "firefox",
-    "path": "firefox/bitfer.yaml"
+  "mesa": {
+    "name": "mesa",
+    "path": "mesa/bitfer.yaml"
+  },
+  "rust": {
+    "name": "rust",
+    "path": "rust/bitfer.yaml"
+  },
+  "pipewire": {
+    "name": "pipewire",
+    "path": "pipewire/bitfer.yaml"
+  },
+  "supertuxkart": {
+    "name": "supertuxkart",
+    "path": "supertuxkart/bitfer.yaml"
   }
 }

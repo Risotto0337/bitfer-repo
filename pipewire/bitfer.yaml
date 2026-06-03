@@ -1,0 +1,10 @@
+name: pipewire
+
+source:
+  url: https://gitlab.freedesktop.org/pipewire/pipewire/-/archive/1.2.0/pipewire-1.2.0.tar.gz
+
+build:
+  steps:
+    - meson setup build
+    - ninja -C build
+    - DESTDIR=$DESTDIR ninja -C build install

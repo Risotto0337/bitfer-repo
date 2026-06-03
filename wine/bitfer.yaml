@@ -1,0 +1,10 @@
+name: wine
+
+source:
+  url: https://dl.winehq.org/wine/source/10.x/wine-10.0.tar.xz
+
+build:
+  steps:
+    - ./configure --prefix=/usr
+    - make -j$(nproc)
+    - make install DESTDIR=$DESTDIR
